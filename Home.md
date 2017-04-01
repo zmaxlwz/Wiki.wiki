@@ -1,3 +1,3 @@
 Welcome to my study notes!
 
-[content](https://github.com/zmaxlwz/Data-Exploration/wiki/content)
+[B+ tree](https://github.com/zmaxlwz/Data-Exploration/wiki/content)
