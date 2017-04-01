@@ -1,1 +1,1 @@
-random sampling in b+ tree
+study notes
