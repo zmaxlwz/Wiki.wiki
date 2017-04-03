@@ -1,0 +1,1 @@
+Athena is a system in AWS that helps run SQL query on S3 files.
