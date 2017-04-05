@@ -5,7 +5,7 @@ Welcome to my study notes!
 * [Random Sampling in B+ tree](https://github.com/zmaxlwz/Wiki/wiki/Random-Sampling-on-B--tree)
 
 ### Hadoop
-* [HDFS] (https://github.com/zmaxlwz/Wiki/wiki/HDFS)
+* [HDFS](https://github.com/zmaxlwz/Wiki/wiki/HDFS)
 * MapReduce
 * Yarn
 
