@@ -4,6 +4,9 @@ Welcome to my study notes!
 * [B+ tree](https://github.com/zmaxlwz/Wiki/wiki/B-tree)
 * [Random Sampling in B+ tree](https://github.com/zmaxlwz/Wiki/wiki/Random-Sampling-on-B--tree)
 
+### PostgreSQL
+* [useful commands] (https://github.com/zmaxlwz/Wiki/wiki/PostgreSQL)
+
 ### Hadoop
 * [HDFS](https://github.com/zmaxlwz/Wiki/wiki/HDFS)
 * MapReduce
