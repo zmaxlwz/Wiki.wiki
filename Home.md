@@ -5,7 +5,7 @@ Welcome to my study notes!
 * [Random Sampling in B+ tree](https://github.com/zmaxlwz/Wiki/wiki/Random-Sampling-on-B--tree)
 
 ### PostgreSQL
-* [useful commands](https://github.com/zmaxlwz/Wiki/wiki/PostgreSQL-psql-commands)
+* [psql useful commands](https://github.com/zmaxlwz/Wiki/wiki/PostgreSQL-psql-commands)
 
 ### Hadoop
 * [HDFS](https://github.com/zmaxlwz/Wiki/wiki/HDFS)
